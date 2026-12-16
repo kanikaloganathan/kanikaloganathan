@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/header1.gif" width="100%" alt="Kanika Loganathan - AI Engineer"/>
+<img src="assets/header2.gif" width="100%" alt="Kanika Loganathan - AI Engineer"/>
 
 <img src="assets/megumi-action.gif" width="100%" alt="Megumi action animation"/>
 
@@ -21,11 +21,10 @@
 
 <div align="center">
 
-`01 / PROFILE`
+`PROFILE`
 
 </div>
 
-B.Tech Artificial Intelligence and Data Science student interested in engineering intelligent systems, fine-tuning language models and optimizing AI inference.
 
 Currently exploring:
 
@@ -38,7 +37,7 @@ Currently exploring:
 
 <div align="center">
 
-`02 / SELECTED PROJECTS`
+`SELECTED PROJECTS`
 
 </div>
 
@@ -73,7 +72,7 @@ Currently exploring:
 
 <div align="center">
 
-`03 / ENGINEERING STACK`
+` ENGINEERING STACK`
 
 </div>
 
@@ -94,7 +93,7 @@ Currently exploring:
 
 <div align="center">
 
-`04 / GITHUB ACTIVITY`
+` GITHUB ACTIVITY`
 
 <img src="https://github-readme-stats.vercel.app/api?username=kanikaloganathan&show_icons=true&hide_border=true&bg_color=080D19&title_color=79A9F5&icon_color=79A9F5&text_color=C8D5E8" height="165"/>
 
@@ -108,7 +107,7 @@ Currently exploring:
 
 <div align="center">
 
-`05 / CONTRIBUTION ACTIVITY`
+`CONTRIBUTION ACTIVITY`
 
 <img src="https://raw.githubusercontent.com/kanikaloganathan/kanikaloganathan/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
