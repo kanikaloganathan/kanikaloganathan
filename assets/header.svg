@@ -1,0 +1,40 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050914"/>
+      <stop offset="0.55" stop-color="#101E38"/>
+      <stop offset="1" stop-color="#050914"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#315A9B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#83B5FF"/>
+      <stop offset="1" stop-color="#315A9B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="190" rx="14" fill="url(#bg)"/>
+  <g fill="none" stroke="#4976B9" opacity=".22">
+    <path d="M0 145 L230 0 M80 190 L300 0 M760 190 L950 0"/>
+    <path d="M0 165 L260 0 M820 190 L1000 20"/>
+  </g>
+  <path d="M80 145 H920" stroke="url(#line)" stroke-width="1.5"/>
+  <text x="500" y="76" fill="#F0F5FF" font-size="39"
+        font-family="Arial, sans-serif" font-weight="700"
+        text-anchor="middle" letter-spacing="4">
+    KANIKA LOGANATHAN
+  </text>
+  <text x="500" y="112" fill="#8CB8FF" font-size="16"
+        font-family="monospace" text-anchor="middle"
+        letter-spacing="5">
+    ARTIFICIAL INTELLIGENCE  /  MACHINE LEARNING
+  </text>
+  <text x="500" y="170" fill="#637FA9" font-size="10"
+        font-family="monospace" text-anchor="middle"
+        letter-spacing="3">
+    BUILDING • EXPERIMENTING • OPTIMIZING
+  </text>
+  <circle cx="100" cy="35" r="3" fill="#8CB8FF"/>
+  <circle cx="900" cy="35" r="3" fill="#8CB8FF"/>
+  <circle cx="130" cy="155" r="2" fill="#8CB8FF"/>
+  <circle cx="870" cy="155" r="2" fill="#8CB8FF"/>
+</svg>
