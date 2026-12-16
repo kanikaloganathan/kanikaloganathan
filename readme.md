@@ -1,13 +1,11 @@
 
 <div align="center">
-
-<img src="assets/header2.gif" width="100%" alt="Kanika Loganathan - AI Engineer"/>
+<h1 align="center">Hey, I'm Kanika.</h1>
+<img src="assets/header2.gif" width="100%"/>
 
 <img src="assets/megumi-action.gif" width="100%" alt="Megumi action animation"/>
 
 <br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=900&color=6F9FE8&center=true&vCenter=true&width=750&lines=ARTIFICIAL+INTELLIGENCE+%26+DATA+SCIENCE;LLM+ENGINEERING+%7C+GENERATIVE+AI;RAG+SYSTEMS+%7C+MODEL+OPTIMIZATION;EXPLORING+AI+FOR+EDA" />
 
 <br/>
 
