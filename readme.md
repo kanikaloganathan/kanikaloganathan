@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Kanika Loganathan - AI Engineer"/>
+<img src="assets/header1.gif" width="100%" alt="Kanika Loganathan - AI Engineer"/>
 
 <img src="assets/megumi-action.gif" width="100%" alt="Megumi action animation"/>
 
