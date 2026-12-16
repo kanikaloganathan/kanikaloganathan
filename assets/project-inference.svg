@@ -1,0 +1,9 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="155" viewBox="0 0 480 155">
+<rect width="480" height="155" rx="12" fill="#0B1425" stroke="#29446B"/>
+<rect x="0" y="0" width="5" height="155" rx="2" fill="#75A9F5"/>
+<text x="25" y="34" fill="#75A9F5" font-size="12" font-family="monospace">PROJECT_04 / AI SYSTEMS</text>
+<text x="25" y="72" fill="#EDF4FF" font-size="22" font-weight="bold" font-family="Arial">Inference Optimization</text>
+<text x="25" y="100" fill="#9BAFCB" font-size="13" font-family="Arial">TensorRT · vLLM · ONNX Runtime</text>
+<text x="25" y="130" fill="#75A9F5" font-size="11" font-family="monospace">EXPLORE PROFILE  →</text>
+</svg>
